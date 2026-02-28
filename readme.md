@@ -40,4 +40,3 @@ This project follows a clean layered structure:
 
 ---
 
-## 📂 Folder Structure
